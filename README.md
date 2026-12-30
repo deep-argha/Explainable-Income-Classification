@@ -371,3 +371,6 @@ The app trains a smaller Random Forest (`min_samples_leaf=5`) so it fits on free
 
 ## Data source
 UCI Machine Learning Repository, Adult dataset (CC BY 4.0).
+
+## Live demo
+https://income-explainer-argha.streamlit.app
