@@ -1,0 +1,153 @@
+{
+  "stage": 6,
+  "model": "RandomForestClassifier",
+  "training_samples": 32561,
+  "test_samples": 16281,
+  "sensitive_attributes": {
+    "sex": {
+      "attribute": "sex",
+      "group_metrics": {
+        "Male": {
+          "sample_count": 10860,
+          "positive_rate": 0.2609576427255985,
+          "true_positive_rate": 0.6243857493857494,
+          "false_positive_rate": 0.10533929510783797,
+          "precision": 0.7173606210303458,
+          "recall": 0.6243857493857494
+        },
+        "Female": {
+          "sample_count": 5421,
+          "positive_rate": 0.08337945028592511,
+          "true_positive_rate": 0.5559322033898305,
+          "false_positive_rate": 0.025667563651417927,
+          "precision": 0.7256637168141593,
+          "recall": 0.5559322033898305
+        }
+      },
+      "fairness_differences": {
+        "positive_rate": {
+          "best_group": "Male",
+          "best_value": 0.2609576427255985,
+          "worst_group": "Female",
+          "worst_value": 0.08337945028592511,
+          "difference": 0.1775781924396734
+        },
+        "true_positive_rate": {
+          "best_group": "Male",
+          "best_value": 0.6243857493857494,
+          "worst_group": "Female",
+          "worst_value": 0.5559322033898305,
+          "difference": 0.06845354599591891
+        },
+        "false_positive_rate": {
+          "best_group": "Male",
+          "best_value": 0.10533929510783797,
+          "worst_group": "Female",
+          "worst_value": 0.025667563651417927,
+          "difference": 0.07967173145642005
+        },
+        "precision": {
+          "best_group": "Female",
+          "best_value": 0.7256637168141593,
+          "worst_group": "Male",
+          "worst_value": 0.7173606210303458,
+          "difference": 0.008303095783813497
+        },
+        "recall": {
+          "best_group": "Male",
+          "best_value": 0.6243857493857494,
+          "worst_group": "Female",
+          "worst_value": 0.5559322033898305,
+          "difference": 0.06845354599591891
+        }
+      },
+      "demographic_parity_ratio": 0.3195133486609551,
+      "equal_opportunity_difference": 0.06845354599591891
+    },
+    "race": {
+      "attribute": "race",
+      "group_metrics": {
+        "Black": {
+          "sample_count": 1561,
+          "positive_rate": 0.08584240871236387,
+          "true_positive_rate": 0.5418994413407822,
+          "false_positive_rate": 0.026772793053545588,
+          "precision": 0.7238805970149254,
+          "recall": 0.5418994413407822
+        },
+        "White": {
+          "sample_count": 13946,
+          "positive_rate": 0.21647784310913523,
+          "true_positive_rate": 0.6200573065902579,
+          "false_positive_rate": 0.08177123182861515,
+          "precision": 0.7167936402782378,
+          "recall": 0.6200573065902579
+        },
+        "Asian-Pac-Islander": {
+          "sample_count": 480,
+          "positive_rate": 0.23333333333333334,
+          "true_positive_rate": 0.631578947368421,
+          "false_positive_rate": 0.08069164265129683,
+          "precision": 0.75,
+          "recall": 0.631578947368421
+        },
+        "Other": {
+          "sample_count": 135,
+          "positive_rate": 0.08888888888888889,
+          "true_positive_rate": 0.4,
+          "false_positive_rate": 0.01818181818181818,
+          "precision": 0.8333333333333334,
+          "recall": 0.4
+        },
+        "Amer-Indian-Eskimo": {
+          "sample_count": 159,
+          "positive_rate": 0.05660377358490566,
+          "true_positive_rate": 0.3157894736842105,
+          "false_positive_rate": 0.02142857142857143,
+          "precision": 0.6666666666666666,
+          "recall": 0.3157894736842105
+        }
+      },
+      "fairness_differences": {
+        "positive_rate": {
+          "best_group": "Asian-Pac-Islander",
+          "best_value": 0.23333333333333334,
+          "worst_group": "Amer-Indian-Eskimo",
+          "worst_value": 0.05660377358490566,
+          "difference": 0.1767295597484277
+        },
+        "true_positive_rate": {
+          "best_group": "Asian-Pac-Islander",
+          "best_value": 0.631578947368421,
+          "worst_group": "Amer-Indian-Eskimo",
+          "worst_value": 0.3157894736842105,
+          "difference": 0.3157894736842105
+        },
+        "false_positive_rate": {
+          "best_group": "White",
+          "best_value": 0.08177123182861515,
+          "worst_group": "Other",
+          "worst_value": 0.01818181818181818,
+          "difference": 0.06358941364679696
+        },
+        "precision": {
+          "best_group": "Other",
+          "best_value": 0.8333333333333334,
+          "worst_group": "Amer-Indian-Eskimo",
+          "worst_value": 0.6666666666666666,
+          "difference": 0.16666666666666674
+        },
+        "recall": {
+          "best_group": "Asian-Pac-Islander",
+          "best_value": 0.631578947368421,
+          "worst_group": "Amer-Indian-Eskimo",
+          "worst_value": 0.3157894736842105,
+          "difference": 0.3157894736842105
+        }
+      },
+      "demographic_parity_ratio": 0.24258760107816713,
+      "equal_opportunity_difference": 0.3157894736842105
+    }
+  },
+  "interpretation_note": "Fairness metrics describe differences in model behavior across observed groups. They do not establish causal relationships or prove that the model caused the observed socioeconomic differences."
+}
